@@ -27,55 +27,55 @@ Relationships:
 This file contains all required SQL queries that solve real-world business problems.
 
 ### 🔹 Query 1: Retrieve Booking Information with Customer and Vehicle Name
-### Purpose:
+#### Purpose:
 Fetch booking details along with the customer name and vehicle name.
 
-### Concepts Used:
+#### Concepts Used:
 - JOIN
 - Filtering by user role
 
-### Explanation:
+#### Explanation:
 This query joins the bookings, users, and vehicles tables to display complete booking information.
 Only bookings made by users with the role customer are shown.
 
 ### 🔹 Query 2: Find Vehicles That Have Never Been Booked
-### Purpose:
+#### Purpose:
 Identify vehicles that do not appear in the bookings table.
 
-### Concepts Used:
+#### Concepts Used:
 
 - NOT EXISTS
 - Subquery
 - ORDER BY
 
-### Explanation:
+#### Explanation:
 The query checks for vehicles where no matching record exists in the bookings table.
 This is useful to identify unused or idle vehicles.
 
 ### 🔹 Query 3: Retrieve Available Cars Only
 
-### Purpose:
+#### Purpose:
 List vehicles that are:
 - of type car
 - currently available
 
-### Concepts Used:
+#### Concepts Used:
 - WHERE clause
 - Multiple conditions using AND
 
-### Explanation:
+#### Explanation:
 This query filters vehicles based on their type and availability status, which is a common real-world requirement for rental systems.
 
 ### 🔹 Query 4: Vehicles with More Than 2 Bookings
-### Purpose:
+#### Purpose:
 Find vehicles that have been booked more than two times.
 
-### Concepts Used:
+#### Concepts Used:
 - GROUP BY
 - Aggregate function COUNT
 - HAVING clause
 
-### Explanation:
+#### Explanation:
 The query groups booking records by vehicle and counts the number of bookings per vehicle.
 Only vehicles with more than two bookings are displayed, helping identify high-demand vehicles.
 
